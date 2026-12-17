@@ -1,0 +1,14 @@
+# Local files
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+*.bak
+*.zip
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+WTF/
+SavedVariables/

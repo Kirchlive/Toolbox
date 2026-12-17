@@ -1,0 +1,87 @@
+## Interface: 16001
+## Title: Toolbox Beta V1.0.0
+## Notes: Professions, crafting, shopping and guild recipes for WoW Forever. Open with /tb.
+## Version: 1.0.0-beta
+## Author: Kirchlive
+## X-License: MIT
+## Category: Professions
+## Category-deDE: Berufe
+## X-Category: Professions
+## IconTexture: Interface\AddOns\Toolbox\Media\Logo
+## SavedVariables: ToolboxDB
+## SavedVariablesPerCharacter: ToolboxCharDB
+## AddonCompartmentFunc: Toolbox_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: Toolbox_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: Toolbox_OnAddonCompartmentLeave
+## OptionalDeps: ForeverProfessionMaster
+
+# Core (Config first: creates the namespace)
+Core\Config.lua
+Locales\Locale.lua
+Locales\deDE.lua
+Core\Core.lua
+Core\Settings.lua
+Core\Utils.lua
+Core\Commands.lua
+
+# Data (hand-kept, then generated; ItemSources/RecipeSources: QuestieDB + ForeverDB, GPL-3.0; TrainerRanks/RecipeLoot: AtlasLootClassic, GPL-2.0)
+# RecipeTrainers: ItemTree EraSources + ForeverDB + QuestieDB, GPL-3.0 with the notices in the file.
+Data\Professions.lua
+Data\Guides.lua
+Data\Generated.lua
+Data\TrainerRanks.lua
+Data\RecipeTrainers.lua
+Data\Catalog.lua
+Data\ItemSources.lua
+Data\RecipeSources.lua
+Data\RecipeLoot.lua
+Data\CraftRequirements.lua
+Data\ProfessionExtras.lua
+# AidVir/wow-forever-favor (MIT): trainer fees, writs, Favor crates; Fishing: CMaNGOS GPL-3.0
+Data\TrainerFees.lua
+Data\Writs.lua
+Data\Favor.lua
+Data\Fishing.lua
+Data\Tools.lua
+# Market: written by Tools/update_market.py (optional local snapshot), read at login/reload
+Data\Market.lua
+
+# Modules (logic, no frames of their own except event owners)
+Modules\Session.lua
+Modules\Recipes.lua
+Modules\Cooldowns.lua
+Modules\Guild.lua
+Modules\GuildDirectory.lua
+Modules\GuildSourcesA.lua
+Modules\GuildSourcesB.lua
+Modules\GuildSourcesC.lua
+Modules\MapPins.lua
+Modules\Queue.lua
+Modules\EnchantMatch.lua
+Modules\EnchantTrade.lua
+Modules\Shopping.lua
+Modules\Market.lua
+Modules\Auction.lua
+Modules\Guide.lua
+Modules\Money.lua
+Modules\Writs.lua
+Modules\Favor.lua
+Modules\Fishing.lua
+
+# UI (Widgets and Window before the pages that register into them)
+UI\Widgets.lua
+UI\Window.lua
+UI\Detach.lua
+UI\Launcher.lua
+UI\CraftPage.lua
+UI\QueueWindow.lua
+UI\ShoppingPage.lua
+UI\GuildPage.lua
+UI\AuctionDialog.lua
+UI\EnchantTrade.lua
+UI\GuidePage.lua
+UI\Cooldowns.lua
+UI\MarketPage.lua
+UI\SettingsPage.lua
+
+# Made by Kirchlive  Beta push not for Share or Curseforge

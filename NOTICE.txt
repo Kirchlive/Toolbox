@@ -1,0 +1,105 @@
+Toolbox - notices, attributions and sources
+
+Toolbox's code is MIT licensed (LICENSE.txt). Some data files are derived from the sources below and keep those
+sources' licences; LICENSE.txt lists which file is under which licence. The GPL-2.0 files (Data/TrainerRanks.lua,
+Data/RecipeLoot.lua) are kept as separate files, apart from the GPL-3.0 files.
+
+1. ForeverDB.net
+   Data from ForeverDB.net (https://foreverdb.net)
+
+   Used in: Data/RecipeSources.lua (ForeverDB_Helper routes/dungeons; ForeverDB Data/Items.lua and Data/NPCs.lua
+   vendor/quest/drop facts as the last fallback; Data/QuestGuide.lua quest rewards; Data/Loot.lua and Data/Raids.lua
+   closed raids; Data/NPCs.lua sellers of sourced items), Data/RecipeTrainers.lua (ForeverDB_Helper trainers; ForeverDB
+   Data/Recipes.lua trainer counts and costs incl. tc corrections; Data/NPCs.lua profTrainers names; Data/Camp.lua
+   ranks), Data/ProfessionExtras.lua (ForeverDB Data/Gather.lua gathering nodes, zones and herb/ore skills (Forever
+   client via ForeverDB); Data/NPCs.lua sold lists filter and add reagent vendors; Data/Recipes.lua Favor costs;
+   ForeverDB_Helper Data/Professions.lua Expert/Artisan trainers and the Tailoring Artisan level (Classic data until
+   seen)), Data/ItemSources.lua (reagent vendor flags from Data/NPCs.lua, quest flags of the extraction, (vendor flags of teaching items without a QuestieDB vendor, from the
+   ForeverDB_Helper routes and ForeverDB Data/NPCs.lua), Data/Guides.lua (gathering zone names checked against
+   ForeverDB Data/Gather.lua), all taken from the ForeverDB and ForeverDB_Helper addons.
+   Licence: GPL-3.0 with this additional term (GPL-3.0 section 7(b)), reproduced from ForeverDB's LICENSE.txt:
+
+     If you copy, modify or convey this addon, any of its files, or data taken from them, in any form (another
+     addon, a website, an app, a bot, a spreadsheet), you must:
+       1. keep the line that starts "-- Data: ForeverDB.net (https://foreverdb.net)" and the other copyright and
+          licence notices in every file you take, and
+       2. show this attribution, with the link, in the Appropriate Legal Notices of the work that contains it (its
+          credits, its about text, or wherever it lists its licences and sources):
+
+              Data from ForeverDB.net (https://foreverdb.net)
+
+   This term passes on to anyone who reuses the data from Toolbox's files.
+
+2. QuestieDB / Questie
+   https://github.com/Questie/Questie
+   Used in: Data/ItemSources.lua, Data/RecipeSources.lua, Data/RecipeTrainers.lua (zone names, NPC facts).
+   Licence: GPL-3.0. QuestieDB's own licence notes that content from historic Questie contributors may not be
+   covered by every contributor's consent ("when in doubt consider QuestieDB content not covered above as 'all
+   rights reserved'"); Toolbox uses it in the open-source spirit QuestieDB describes.
+
+3. CMaNGOS classic-db
+   https://github.com/cmangos/classic-db
+   Used in: Data/RecipeTrainers.lua (trainer spell lists via ItemTree EraSources; quest, special-NPC and object
+   teachers from quest_template, dbscripts_on_gossip, npc_trainer and creature_template_spells) and ForeverDB_Helper
+   facts.
+   Licence: GPL-3.0. World of Warcraft content and materials are trademarks and copyrights of Blizzard or its
+   licensors. CMaNGOS is not affiliated with Blizzard or its licensors.
+
+4. ItemTree EraSources
+   https://github.com/Rockjaw-Bonesnapper-Co/itemtree-era-sources
+   Used in: Data/RecipeTrainers.lua (trainer relations, modified and reduced).
+   Licence: GPL-3.0 (EraSources only; one trainer-name alias, Bengus Forjahonda = NPC 4258, was checked against
+   ItemTree's GPL-3.0 OpenNames_esES.lua; other recorded facts are listed separately below).
+
+   2026-12-15 line report update
+   Data from ForeverDB.net (https://foreverdb.net)
+   Additional data in TrainerFees (Recipes), Writs (QuestForever), Fishing and ProfessionExtras (ProfGuides),
+   ProfessionExtras and RecipeSources (Loot), and their generator inputs. See item 1 for the attribution term.
+   ProfessionExtras now uses OneForAll 6.16.1. The source refresh also uses the current QuestieDB.
+   Recorded facts were checked against ItemTree PlayerSources, ProfessionTracks, Supplies and BossLootIndex,
+   ForeverArtisan SeedTrainers and fishing records, ProfessionMaster source, standing, mining and rank tables,
+   Polestar NodeData and ForeverDungeonRoutes entrance points. No addon code from these sources was imported.
+   Vendor standings are provisional, with 2586 for Alliance and 2587 for Horde. They do not change item requirements.
+   The source projects retain their rights. This local reconciliation does not establish redistribution permission
+   for third-party datasets.
+
+5. AtlasLootClassic
+   https://github.com/Hoizame/AtlasLootClassic
+   Used in: Data/TrainerRanks.lua, Data/RecipeLoot.lua (boss and trash drops read directly from the loaded
+   DungeonsAndRaids boss lists).
+   Licence: GPL-2.0.
+
+6. Forever Profession Master 1.6.2
+   by "OpenAI for the WoW Forever community"
+   Toolbox is a from-scratch rebuild of it. Licence: MIT (its notice is kept in LICENSE.txt).
+
+7. OneForAll 6.15.0
+   by Smoergi. Licence: GPL-3.0-or-later.
+   Used in: Data/ProfessionExtras.lua (generated by Tools/gen_profession_extras.py): profession rank/fee tables
+   (CMaNGOS classic-db, GPL-3.0), Merchant's Favor recipe lists, reagent sources (QuestieDB GPL-3.0, Wowhead Forever
+   facts), limited vendor goods and dungeon boss drops; Data/RecipeTrainers.lua cites its ProfessionFees.lua special
+   teach groups (Discolored potion teachers) and takes learn ranks (req) for recipes no other table ranks
+   (RECIPE_RANKS); Data/RecipeSources.lua and Data/ItemSources.lua take its recipe vendors (src.v) for teaching items
+   no other source covers, and its object sources (src.o). Only data is taken; no OneForAll code is used.
+   OneForAll's own data comes from the Forever client (wago.tools), QuestieDB, Wowhead Forever (recipe and reagent
+   sources, vendor stock, boss drops) and the wowtbc.gg WoW Forever recipe data (learn levels marked rw).
+   OneForAll's ProfessionData.lua (Merchant's Favor recipes) is derived from ProfessionDB / LibProfessionDB:
+   MIT License, Copyright (c) 2026 Pimptasty (full text in LICENSE.txt).
+
+8. WoW Forever Market Tools (wow-forever-favor)
+   by AidVir. https://github.com/AidVir/wow-forever-favor
+   Used in: Data/TrainerFees.lua (incl. RECIPE_SPECS from data/specs.json), Data/Writs.lua, Data/Favor.lua, Data/Fishing.lua, Data/Tools.lua (generated by
+   Tools/gen_wff_data.py), and the market methods reimplemented in Lua and Tools/update_market.py (order-book
+   walking, sales estimate from snapshot diffs, trends, leveling/money/Favor/writ ranking). The repository carries no
+   licence file; its data and methods are used under MIT with this attribution (decision of the Toolbox maintainer,
+   2026-11-25). Its trainer data was read from Wowhead Forever; its fishing tables come from CMaNGOS classic-db
+   (GPL-3.0, see item 3), so Data/Fishing.lua is GPL-3.0. No JavaScript of it is used.
+
+9. Auction snapshots: prices.twinmap.app (Twinmap, https://github.com/catubba/twinmap-forever, GPL-3.0)
+   Tools/update_market.py reads the public hourly auction snapshots (taken from Blizzard's Game Data API) that the
+   Twinmap project publishes; no account or credentials are used. Only the endpoint and its JSON layout were learned
+   from Twinmap's source (clean-room, formats only); no Twinmap code is used. Data/Market.lua is generated on the
+   player's machine and not distributed with Toolbox.
+
+World of Warcraft is a trademark of Blizzard Entertainment, Inc. Toolbox is not affiliated with or endorsed by
+Blizzard Entertainment, ForeverDB.net, Questie, CMaNGOS, ItemTree, AtlasLootClassic, OneForAll or AidVir.

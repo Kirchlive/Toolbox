@@ -1,0 +1,6 @@
+<Bindings>
+    <!-- Made by Kirchlive  Beta push not for Share or Curseforge -->
+    <Binding name="TOOLBOX_TOGGLE" header="TOOLBOX" category="ADDONS">
+        Toolbox.Window.Toggle()
+    </Binding>
+</Bindings>

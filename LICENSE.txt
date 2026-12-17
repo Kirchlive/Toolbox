@@ -1,0 +1,111 @@
+Toolbox - licence overview
+
+The Toolbox code and every file not listed under "Exceptions" below are released under the MIT License.
+Toolbox is a rebuild of Forever Profession Master 1.6.2, whose MIT notice is kept further below.
+
+MIT License
+
+Copyright (c) 2026 Toolbox contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+----------------------------------------------------------------------
+Exceptions: data files under the GNU General Public License
+----------------------------------------------------------------------
+These files hold facts derived from GPL-licensed sources and are distributed under the licence named here,
+not under MIT. Their headers carry the original notices; attributions and source links are in NOTICE.txt.
+
+GPL-3.0 (full text: LICENSES/GPL-3.0.txt)
+  Data/TrainerFees.lua     list price corrections using ForeverDB Recipes
+  Data/Writs.lua           quest turn-ins using ForeverDB QuestForever
+  Tools/fishing_facts.json, Tools/profession_facts.json, Tools/source_supplement.json,
+  Tools/trainer_overlay.json and Tools/writ_turnins.json include ForeverDB data.
+  The ForeverDB.net attribution requirement below also applies to these files and Data/Fishing.lua.
+  Data/ItemSources.lua     item sources derived from QuestieDB; vendor flags also from ForeverDB.net and OneForAll
+                           6.15.0 (GPL-3.0-or-later)
+  Data/Guides.lua          leveling routes (routes after wowsod.pro, IDs from the client tables); gathering zone
+                           names from ForeverDB.net
+  Data/RecipeSources.lua   recipe sources derived from QuestieDB and ForeverDB.net; vendor fallback from OneForAll
+                           6.15.0 (GPL-3.0-or-later)
+  Data/RecipeTrainers.lua  recipe trainers derived from ItemTree EraSources (CMaNGOS classic-db), CMaNGOS
+                           classic-db teachers, ForeverDB.net, QuestieDB and OneForAll's teach groups and learn
+                           ranks
+  Data/ProfessionExtras.lua profession ranks/fees, Merchant's Favor recipes, reagent sources, limited vendor goods
+                           and dungeon boss drops derived from OneForAll 6.15.0 (GPL-3.0-or-later); gathering
+                           nodes from ForeverDB.net
+  Data/Fishing.lua         fishing spots, catch tables, lures and poles from CMaNGOS classic-db via
+                           AidVir/wow-forever-favor
+  ItemSources.lua, Guides.lua, RecipeSources.lua, RecipeTrainers.lua and ProfessionExtras.lua carry the ForeverDB.net
+  additional term under GPL-3.0 section 7(b):
+  keep their "-- Data: ForeverDB.net (https://foreverdb.net)" line and show the credit
+  "Data from ForeverDB.net (https://foreverdb.net)" (see NOTICE.txt).
+
+GPL-2.0 (full text: LICENSES/GPL-2.0.txt)
+  Data/TrainerRanks.lua    trainer learn ranks derived from AtlasLootClassic
+  Data/RecipeLoot.lua      boss and trash recipe drops derived from AtlasLootClassic
+
+----------------------------------------------------------------------
+Forever Profession Master 1.6.2 (the original this rebuild is based on)
+----------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2026
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+----------------------------------------------------------------------
+ProfessionDB / LibProfessionDB (Merchant's Favor recipes in Data/ProfessionExtras.lua, via OneForAll ProfessionData.lua)
+----------------------------------------------------------------------
+MIT License
+
+Copyright (c) 2026 Pimptasty
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
